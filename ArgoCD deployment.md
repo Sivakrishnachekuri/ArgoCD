@@ -12,7 +12,7 @@ GitOps is a modern way to manage Kubernetes deployments.
 **Why GitOps?**
 
 * Every change is tracked in Git history.
-* Easy rollbacks.
+* Easy rollbacks
 * Fewer manual mistakes.
 * Strong security (no direct cluster access for everyone).
 
