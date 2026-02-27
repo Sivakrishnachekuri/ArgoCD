@@ -258,3 +258,5 @@ kubectl get svc -n dev
 * Delete a pod manually → see self-heal recreate it.
 
 ---
+
+#Thank you for visiting 
